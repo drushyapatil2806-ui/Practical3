@@ -1,2 +1,2 @@
-# Pactical3
+# Practical3
 It's Practical no. 3
